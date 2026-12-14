@@ -1,5 +1,11 @@
 # Tide Ledger
 
+![make.fun competition](https://make.fun/badge/best-fishing-game-20261213-1200.svg)
+![live rank](https://make.fun/badge/best-fishing-game-20261213-1200/Dr0wsyQQQ/makefun-tide-ledger/rank.svg)
+![live reward](https://make.fun/badge/best-fishing-game-20261213-1200/Dr0wsyQQQ/makefun-tide-ledger/reward.svg)
+
+Entered in [Make the best fishing game](https://make.fun/bounty/best-fishing-game-20261213-1200) on make.fun.
+
 A fishing day kept like an account book.
 
 ## The idea
